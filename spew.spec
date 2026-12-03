@@ -1,6 +1,6 @@
 %define name spew
 %define version 1.0.8
-%define release 2
+%define release 3
 
 Summary: An I/O benchmark tool
 Name: %{name}
@@ -10,7 +10,7 @@ Source0: ftp://ftp.berlios.de/pub/spew/%{version}/%{name}-%{version}.tgz
 Patch0: %{name}-1.0.7-fix-str-fmt.patch
 License: GPLv2
 Group:	 System/Kernel and hardware 
-Url: https://spew.berlios.de/
+Url: https://web.archive.org/web/20140330140018/http://spew.berlios.de/
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 BuildRequires:	autoconf
 BuildRequires:	automake
